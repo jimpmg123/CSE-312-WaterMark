@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment / local secrets
+.env
+*.env.local
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Stable Diffusion / Hugging Face local cache
+hf-cache/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
