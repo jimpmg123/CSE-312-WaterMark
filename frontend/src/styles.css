@@ -439,6 +439,105 @@ textarea {
   margin: 0;
 }
 
+.key-demo {
+  display: grid;
+  gap: 24px;
+  max-width: 1280px;
+}
+
+.key-form {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.inline-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.key-note {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.code-compare-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.code-card {
+  display: grid;
+  gap: 16px;
+}
+
+.code-card-title {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.code-card-title h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.change-pill {
+  background: #ecfeff;
+  border: 1px solid #a5f3fc;
+  border-radius: 999px;
+  color: #155e75;
+  font-size: 14px;
+  font-weight: 800;
+  justify-self: start;
+  padding: 7px 12px;
+}
+
+.code-row {
+  display: grid;
+  gap: 8px;
+}
+
+.code-row > span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.bit-string {
+  background: #020617;
+  border-radius: 8px;
+  color: #e2e8f0;
+  display: block;
+  font-family: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 24px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  padding: 16px;
+}
+
+.bit {
+  border-radius: 4px;
+  display: inline-block;
+  min-width: 0.68em;
+  text-align: center;
+}
+
+.bit.changed {
+  background: #facc15;
+  color: #111827;
+  font-weight: 900;
+}
+
+.bit-fade {
+  color: #94a3b8;
+}
+
 @keyframes spin {
   to {
     transform: rotate(360deg);
@@ -468,7 +567,13 @@ textarea {
   .note-grid,
   .split-preview,
   .debug-images,
-  .debug-metrics {
+  .debug-metrics,
+  .key-form,
+  .code-compare-grid {
     grid-template-columns: 1fr;
+  }
+
+  .bit-string {
+    font-size: 18px;
   }
 }
